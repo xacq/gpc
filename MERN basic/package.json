@@ -4,10 +4,10 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "start": "node src/index.js",
-    "dev": "nodemon src/index.js",
+    "start": "node init && node src/index.js",
+    "dev": "node init && nodemon src/index.js",
     "webpack": "webpack --mode development --watch",
-    "build": "webpack --mode production"
+    "build": "node init && webpack --mode production"
   },
   "keywords": [],
   "author": "",
