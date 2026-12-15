@@ -5,8 +5,6 @@ import matplotlib.pyplot as plt
 import numpy as np
 from matplotlib.widgets import Slider, Button
 
-import utils.transport
-import utils.session
 # Definimos las constantes del modelo del metronomo de Beethoven
 # Masas
 M = 30.8  # Peso del contrapeso inferior del metronomo

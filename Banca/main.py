@@ -1,8 +1,6 @@
 import sqlite3
 
 
-import utils.transport
-import utils.session
 def sql_connection():
     try:
         conexion=sqlite3.connect('Cuenta_Corriente.db')
